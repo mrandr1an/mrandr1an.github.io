@@ -2,7 +2,7 @@
 title: Hello World
 date: 2026-12-12
 tags:
-	- blog
+- blog
 ---
 
 This is my first blog
